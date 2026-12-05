@@ -1,4 +1,4 @@
-# Wiring IT'INIANZ up to Google Drive
+# Wiring up to Google Drive
 
 This replaces Firebase entirely. Memories and album metadata live in
 `notes.json`, comments on photos live with their photo records in `notes.json`,
@@ -8,11 +8,11 @@ Drive subfolder where its photos are stored.
 
 ## 1. Create the Drive folder
 
-Make a new folder in Google Drive (e.g. "IT'INIANZ Data"). Open it and copy
+Make a new folder in Google Drive (e.g. "GROUP PORTFOLIO Data"). Open it and copy
 the ID out of the URL:
 
 ```
-https://drive.google.com/drive/folders/1AbCdEfGhIjKlMnOpQrStUvWxYz
+https://drive.google.com/drive/folders/Sample_2026
                                         \_____________ this part ____________/
 ```
 
@@ -51,7 +51,7 @@ Open `config.js` and fill in:
 
 ```js
 window.APP_CONFIG = {
-  GAS_URL: "https://script.google.com/macros/s/AKfycb.../exec",
+  GAS_URL: "https://script.google.com/macros/s/Abcd.../exec",
   APP_TOKEN: "the-same-random-string-you-put-in-Code.gs",
 };
 ```
