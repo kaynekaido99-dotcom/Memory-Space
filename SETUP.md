@@ -12,7 +12,7 @@ Make a new folder in Google Drive (e.g. "GROUP PORTFOLIO Data"). Open it and cop
 the ID out of the URL:
 
 ```
-https://drive.google.com/drive/folders/Sample_2026
+https://drive.google.com/drive/folders/string
                                         \_____________ this part ____________/
 ```
 
